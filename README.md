@@ -87,4 +87,4 @@ The Streamlit dashboard provides city, week, day/night window and experiment-arm
 
 ## AI usage disclosure
 
-AI tools assisted with code organization, query drafting and documentation. The analysis was checked against the supplied cost sheet, source row counts, SQL execution, independent Pandas calculations, formula assertions and SQL validation queries. The report records a specific AI-assisted workflow mistake and how it was caught and corrected; AI output was not accepted without verification.
+AI tools assisted with code organization, query drafting and documentation. 
